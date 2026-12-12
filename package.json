@@ -26,5 +26,9 @@
 	},
 	"engines": {
 		"node": "24.x"
+	},
+	"dependencies": {
+		"@astrojs/vercel": "^9.0.5",
+		"@vercel/analytics": "^2.0.1"
 	}
 }
